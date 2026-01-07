@@ -1,0 +1,16 @@
+.\objects\main.o: FreeRTOS\FreeRTOS-Kernel\examples\cmake_example\main.c
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\FreeRTOS.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\examples\template_configuration\FreeRTOSConfig.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\projdefs.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\portable.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\deprecated_definitions.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\portable\GCC\ARM_CM3\portmacro.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\mpu_wrappers.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\task.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\list.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\queue.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\timers.h
+.\objects\main.o: .\FreeRTOS\FreeRTOS-Kernel\include\semphr.h
+.\objects\main.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
